@@ -1,0 +1,156 @@
+{
+  "extraction_date_local": "2026-12-12",
+  "source_thread_id": "01a1fe25-ef98-79f1-b93c-b02702f84935",
+  "source_thread_title": "Feedback on river water quality draft",
+  "source_document": "https://docs.google.com/document/d/1MZfY9OTc3bA38tLOZPszZeF2kg5P12O3zINsayMVcfY/edit?tab=t.tj7gsee20ckd",
+  "source_notebooks": [
+    {
+      "path": "C:\\Users\\wndlr\\Documents\\Codex\\2026-11-21\\new-chat-5\\outputs\\water_quality_xgboost_DO_only_retrained.ipynb",
+      "notebook_sha256": "335f26ca826e6c4f61d68645a801cdab74567e7c1a090df1d44462ca956a2f46",
+      "embedded_csv_sha256": "388a521d2153b8f037f29e5822953a3be6acc7194ac399763725b1163139237b",
+      "source_cell_zero_based": 3
+    },
+    {
+      "path": "C:\\Users\\wndlr\\Documents\\Codex\\2026-11-21\\new-chat-5\\outputs\\water_quality_CNN1D_DO_only_retrained.ipynb",
+      "notebook_sha256": "290bae25bef65dc4cd4316a295590dc6151af15d116a105145c4b44295ab5487",
+      "embedded_csv_sha256": "388a521d2153b8f037f29e5822953a3be6acc7194ac399763725b1163139237b",
+      "source_cell_zero_based": 3
+    }
+  ],
+  "embedded_datasets_identical": true,
+  "original_csv": {
+    "file": "water_quality_original.csv",
+    "sha256": "388a521d2153b8f037f29e5822953a3be6acc7194ac399763725b1163139237b",
+    "bytes": 1304719,
+    "rows": 2301,
+    "columns": [
+      "year_month",
+      "year",
+      "month",
+      "station_id",
+      "source_river_group",
+      "district",
+      "ph",
+      "do_mg_l",
+      "bod_mg_l",
+      "air_temp_mean_c",
+      "fc_mpn_100ml",
+      "tc_mpn_100ml",
+      "water_quality_raw",
+      "source_pdf",
+      "source_page",
+      "source_table_row",
+      "station_description",
+      "ph_raw",
+      "do_raw",
+      "bod_raw",
+      "fc_raw",
+      "tc_raw",
+      "ph_qualifier",
+      "do_qualifier",
+      "bod_qualifier",
+      "fc_qualifier",
+      "tc_qualifier",
+      "outlier_review",
+      "weather_station_id",
+      "weather_valid_days",
+      "weather_days_in_month",
+      "weather_coverage_fraction",
+      "weather_station_name",
+      "weather_latitude",
+      "weather_longitude",
+      "weather_source_url",
+      "weather_match_method",
+      "water_sampling_day_known",
+      "temperature_type",
+      "weather_provider",
+      "weather_retrieved_date",
+      "water_source_conflict",
+      "water_source_type",
+      "water_source_url",
+      "source_html_row",
+      "temperature_status",
+      "analysis_ready_do_bod_temperature"
+    ],
+    "column_count": 47,
+    "byte_for_byte_embedded_payload": true
+  },
+  "canonical_csv": {
+    "file": "water_quality.csv",
+    "sha256": "c28ede3b8630aff334211a51f947a793057b195b0070ccb593efd296afa8a9e5",
+    "bytes": 112219,
+    "rows": 2301,
+    "columns": [
+      "station_id",
+      "date",
+      "pH",
+      "DO",
+      "BOD",
+      "air_temp",
+      "river",
+      "district"
+    ],
+    "column_mapping_canonical_to_original": {
+      "station_id": "station_id",
+      "date": "year_month",
+      "pH": "ph",
+      "DO": "do_mg_l",
+      "BOD": "bod_mg_l",
+      "air_temp": "air_temp_mean_c",
+      "river": "source_river_group",
+      "district": "district"
+    },
+    "date_transformation": "year_month YYYY-MM to first-of-month YYYY-MM-01",
+    "row_order_preserved": true,
+    "numeric_values_preserved_as_original_text": true
+  },
+  "dataset_summary": {
+    "station_count": 23,
+    "first_month": "2017-01",
+    "last_month": "2025-12",
+    "distinct_observed_months": 107,
+    "globally_absent_months": [
+      "2020-05"
+    ],
+    "duplicate_station_months": 0,
+    "source_conflict_rows_retained": 75,
+    "missing_numeric_values": {
+      "ph": 0,
+      "do_mg_l": 0,
+      "bod_mg_l": 0,
+      "air_temp_mean_c": 105,
+      "fc_mpn_100ml": 127,
+      "tc_mpn_100ml": 1290
+    },
+    "river_record_counts": {
+      "Bhima": 798,
+      "Indrayani": 301,
+      "Mula": 205,
+      "Mutha": 385,
+      "Pawana": 612
+    },
+    "district_record_counts": {
+      "Pune": 2125,
+      "Solapur": 176
+    },
+    "water_source_type_counts": {
+      "MPCB_NWMP_web_table": 972,
+      "user_provided_MPCB_PDF": 1329
+    },
+    "temperature_type_counts": {
+      "air_not_water": 2301
+    },
+    "weather_station_ids": [
+      "43063099999",
+      "43117099999"
+    ]
+  },
+  "transformations_not_performed": [
+    "No records removed",
+    "No missing-value imputation",
+    "No numerical measurements recalculated",
+    "No external data re-download",
+    "No source-conflict re-resolution"
+  ],
+  "source_interpretation": "Water-source and weather provenance fields are inherited from the previously used research dataset; their agreement with original MPCB/NOAA publications was not independently re-audited during extraction. The original CSV preserves all source and review fields, including the 75 source-conflict flags."
+}
